@@ -1,0 +1,50 @@
+{
+  "keywords": [
+    "sam sung s25",
+    "sam sungs25",
+    "samsungs25"
+  ],
+  "validUser": {
+    "phone": "0973038104",
+    "password": "@Pvp1292004"
+  },
+  "testUsers": [
+    {
+      "phone": "0793450529",
+      "password": "Haipro123"
+    },
+    {
+      "phone": "0334286049",
+      "password": "matkhau12357890"
+    }
+  ],
+  "newsletter": {
+    "validEmail": "22130294@st.hcmuaf.edu.vn",
+    "validPhone": "0849632852",
+    "invalidEmail": "22130294"
+  },
+  "products": {
+    "available": "Xiaomi Redmi Note 13",
+    "outOfStock": "iPhone 11 Pro Max 256GB I Chính hãng VN/A",
+    "contactForPrice": "Macbook Pro 14 M3 Max 128GB - 8TB | Chính hãng Apple Việt Nam",
+    "comparison": "Samsung Galaxy S24 Ultra"
+  },
+  "payment": {
+    "productUrls": [
+      "https://cellphones.com.vn/iphone-16-pro-max.html",
+      "https://cellphones.com.vn/iphone-14.html",
+      "https://cellphones.com.vn/laptop-asus-tuf-gaming-a15-fa506ncg-hn184w.html"
+    ],
+    "address": {
+      "fullName": "Nguyen Van A",
+      "district": "9",
+      "ward": "Tăng",
+      "street": "144/27 Man Thiện"
+    },
+    "discountCodes": {
+      "valid": "VNPAY100K",
+      "invalid": "INVALID123",
+      "expired": "EXPIRED2024"
+    }
+  }
+}
